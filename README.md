@@ -70,3 +70,7 @@ The complete analysis covers:
 ---
 
 *Generated: July 2025*
+
+## Additional Analysis
+
+> **Deep investigation** covering security, upgrades, testing, SCS compliance, adoption, performance, governance, and more: [](./DEEP-INVESTIGATION.md)
