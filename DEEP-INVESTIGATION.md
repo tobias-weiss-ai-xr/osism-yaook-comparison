@@ -54,8 +54,6 @@
 | **Trivy** | `trivy` role for container vulnerability scanning |
 | **Ubuntu 22 CIS Benchmark** | `ubuntu22-cis.yml` playbook for CIS compliance |
 | **OSQuery** | `osquery` service role for endpoint visibility |
-| **Tobias Fischer** | `tobfisch` (UhuruTec) — contributor |
-| **Rate Limiting** | |
 
 ---
 
@@ -319,4 +317,4 @@ This means OSISM can provide OpenStack AND Kubernetes from the same infrastructu
 
 ---
 
-*Generated: July 2025. Based on source code analysis of cloned repositories.*
+*Generated July 2025. Based on source-code analysis of cloned repositories.*

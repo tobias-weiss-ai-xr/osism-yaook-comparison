@@ -912,4 +912,4 @@ Yaook provides:
 
 ---
 
-*Generated from source-code analysis of Yaook operator/ and OSISM defaults/, ansible-playbooks/, python-osism/, osism-kubernetes/, metalbox/, ansible-collection-services/, ansible-collection-commons/, generics/, cloud-in-a-box/ — July 2025*
+*Generated July 2025. Based on source-code analysis of Yaook `operator/` and OSISM `defaults/`, `ansible-playbooks/`, `python-osism/`, `osism-kubernetes/`, `metalbox/`, `ansible-collection-services/`, `ansible-collection-commons/`, `generics/`, `cloud-in-a-box/`.*

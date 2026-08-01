@@ -235,4 +235,4 @@ This is significant: **Cloud&Heat and UhuruTec** bridge both ecosystems, suggest
 
 ---
 
-*Generated: July 2025. Based on GitLab API (yaook) and GitHub API (osism) contributor data.*
+*Generated July 2025. Based on GitLab API (Yaook) and GitHub API (OSISM) contributor data.*
