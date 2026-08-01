@@ -73,4 +73,5 @@ The complete analysis covers:
 
 ## Additional Analysis
 
-> **Deep investigation** covering security, upgrades, testing, SCS compliance, adoption, performance, governance, and more: [](./DEEP-INVESTIGATION.md)
+- **[DEEP-INVESTIGATION.md](./DEEP-INVESTIGATION.md)** — Security, upgrades, testing, SCS compliance, adoption, performance, governance, interoperability, and more (14 areas)
+- **[DEEP-INVESTIGATION-PT2.md](./DEEP-INVESTIGATION-PT2.md)** — Granular source-code analysis: SCS standards, testing infrastructure, K8s resource consumption, K3s tenant clusters, security deep dive, upgrade mechanisms, multi-region/DR, SBOM pipeline, Manager CLI architecture, custom patches, edge computing, TLS/crypto, identity federation, OS/runtime support, fork activity, CI/CD details, and comprehensive summary matrix (20 sections)
